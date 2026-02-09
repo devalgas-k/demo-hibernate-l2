@@ -1,0 +1,8 @@
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/DemoApplication.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/config/CacheConfiguration.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/domain/Article.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/domain/Category.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/repository/ArticleRepository.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/repository/ArticleRepositoryWithBagRelationships.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/repository/ArticleRepositoryWithBagRelationshipsImpl.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-hibernate-l2/src/main/java/com/example/demo/repository/CategoryRepository.java

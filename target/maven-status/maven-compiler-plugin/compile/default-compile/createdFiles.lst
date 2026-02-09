@@ -1,0 +1,8 @@
+com/example/demo/DemoApplication.class
+com/example/demo/repository/CategoryRepository.class
+com/example/demo/domain/Article.class
+com/example/demo/domain/Category.class
+com/example/demo/repository/ArticleRepositoryWithBagRelationships.class
+com/example/demo/repository/ArticleRepository.class
+com/example/demo/config/CacheConfiguration.class
+com/example/demo/repository/ArticleRepositoryWithBagRelationshipsImpl.class

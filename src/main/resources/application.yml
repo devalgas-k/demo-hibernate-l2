@@ -1,0 +1,16 @@
+spring:
+  jpa:
+    properties:
+      hibernate:
+        cache:
+          use_second_level_cache: true
+          use_query_cache: true
+          region.factory_class: jcache
+        javax.persistence.sharedCache.mode: ALL
+        generate_statistics: true
+  cache:
+    type: jcache
+logging:
+  level:
+    org.hibernate.stat: info
+    org.hibernate.cache: debug
